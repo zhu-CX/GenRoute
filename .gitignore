@@ -45,3 +45,7 @@ Thumbs.db
 # Documentation and notebooks (not for git)
 docs/
 notebooks/
+
+# Large data files (download separately)
+data/raw/alpaca/alpaca_gpt4_data.json
+data/raw/mmlu/json/auxiliary_train.json
