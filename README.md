@@ -137,10 +137,11 @@ GenRoute/
 ## Citation
 
 ```bibtex
-@article{genroute2025,
+@inproceedings{genroute2026,
   title={GenRoute: Quality-Aware Dynamic Depth Routing for Efficient LLM Inference},
-  author={},
-  year={2025}
+  author={Chenxi Zhu and Xiaoao Zhu and Jie Ren and Feng Tian and Zhiqiang Li and Jie Zheng and Rui Cao},
+  booktitle={Proceedings of the 2026 IEEE International Conference on Parallel and Distributed Systems (ICPADS)},
+  year={2026}
 }
 ```
 
